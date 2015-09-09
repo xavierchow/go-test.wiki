@@ -1,5 +1,5 @@
 # Where to start?
-https://golang.org/doc/ is a good point for learning.
+https://golang.org/doc/ is a good point to start learning.
 
 # Language and Syntax
 I spent several hours to go through all chapters of [A tour of Go](https://tour.golang.org/),
